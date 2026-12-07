@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brian Mburu| Data Analyst</title>
+<meta name="description" content="Data analyst portfolio: Python, SQL, Excel and Power BI projects with dashboards.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top"><span></span>DATA ANALYST BRIAN</a>
+    <ul>
+      <li><a href="#tools">Tools</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+   
+  <div class="wrap">
+    <div>
+      <h1> AM Analyst Brian and I turn messy data into clear decisions.</h1>
+      <p class="lead"> Am Brian a Data analyst working with Python, SQL, Excel and Power BI. I clean the data, find the pattern, and build the dashboard that makes it easy to act on.</p>
+      <div class="btns">
+        <a class="btn primary" href="#projects">See my dashboards</a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+       
+      <div class="stats">
+        <div><b>4</b><span>core tools</span></div>
+        <div><b>50+</b><span>projects completed</span></div>
+        <div><b>20+</b><span>dashboards built</span></div>
+      </div>
+    </div>
+
+    <div class="chart-card">
+      <div class="chart-head"><strong>Monthly sales trend</strong><small>sample data</small></div>
+      <svg class="chart" viewBox="0 0 400 240" role="img" aria-label="Bar chart with a rising trend line">
+        <g stroke="#D5DEE6" stroke-width="1"><line x1="30" y1="40" x2="390" y2="40"/><line x1="30" y1="90" x2="390" y2="90"/><line x1="30" y1="140" x2="390" y2="140"/><line x1="30" y1="190" x2="390" y2="190"/></g>
+        <g fill="#2F6FB5">
+          <rect class="bar" style="animation-delay:.1s" x="44" y="150" width="34" height="40" rx="4"/>
+          <rect class="bar" style="animation-delay:.2s" x="92" y="135" width="34" height="55" rx="4"/>
+          <rect class="bar" style="animation-delay:.3s" x="140" y="145" width="34" height="45" rx="4"/>
+          <rect class="bar" style="animation-delay:.4s" x="188" y="110" width="34" height="80" rx="4"/>
+          <rect class="bar" style="animation-delay:.5s" x="236" y="95" width="34" height="95" rx="4"/>
+          <rect class="bar" style="animation-delay:.6s" x="284" y="80" width="34" height="110" rx="4"/>
+          <rect class="bar" style="animation-delay:.7s" x="332" y="55" width="34" height="135" rx="4"/>
+        </g>
+        <polyline class="line-path" fill="none" stroke="#F2C811" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" points="61,135 109,118 157,128 205,92 253,76 301,58 349,32"/>
+        <g fill="#0F2D43" font-size="11" font-family="IBM Plex Sans" text-anchor="middle"><text x="61" y="210">Jan</text><text x="109" y="210">Feb</text><text x="157" y="210">Mar</text><text x="205" y="210">Apr</text><text x="253" y="210">May</text><text x="301" y="210">Jun</text><text x="349" y="210">Jul</text></g>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<section id="tools">
+  <div class="wrap">
+    <h2>The tools I work with</h2>
+    <p class="sub">Each tool has a job in my workflow, from pulling the data to presenting it.</p>
+    <div class="tools">
+      <article class="tool" style="--c:var(--py)">
+        <h3>Python</h3>
+        <p>Cleaning, analysis and automation.</p>
+        <ul><li>Pandas and NumPy</li><li>Matplotlib and Seaborn</li><li>Data cleaning scripts</li></ul>
+        <div class="meter"><i data-w="80"></i></div><div class="meter-label">Advanced</div>
+      </article>
+      <article class="tool" style="--c:var(--sql)">
+        <h3>SQL</h3>
+        <p>Answering questions straight from databases.</p>
+        <ul><li>Joins and subqueries</li><li>CTEs and window functions</li><li>Aggregations</li></ul>
+        <div class="meter"><i data-w="85"></i></div><div class="meter-label">Strong</div>
+      </article>
+      <article class="tool" style="--c:var(--xl)">
+        <h3>Excel</h3>
+        <p>Fast analysis and clean reports.</p>
+        <ul><li>Pivot tables and charts</li><li>XLOOKUP, IF, SUMIFS</li><li>Power Query</li></ul>
+        <div class="meter"><i data-w="90"></i></div><div class="meter-label">Advanced</div>
+      </article>
+      <article class="tool" style="--c:var(--bi)">
+        <h3>Power BI</h3>
+        <p>Dashboards people actually use.</p>
+        <ul><li>Data modelling</li><li>DAX measures</li><li>Interactive reports</li></ul>
+        <div class="meter"><i data-w="80"></i></div><div class="meter-label">Strong</div>
+      </article>
+    </div>
+    <div class="code-wrap" aria-label="Example SQL query">
+<pre><span class="c">-- Top 5 products by revenue, last quarter</span>
+<span class="k">SELECT</span> p.product_name,
+       <span class="f">SUM</span>(o.quantity * o.unit_price) <span class="k">AS</span> revenue
+<span class="k">FROM</span>   orders o
+<span class="k">JOIN</span>   products p <span class="k">ON</span> p.id = o.product_id
+<span class="k">WHERE</span>  o.order_date &gt;= <span class="s">'2026-07-01'</span>
+<span class="k">GROUP BY</span> p.product_name
+<span class="k">ORDER BY</span> revenue <span class="k">DESC</span>
+<span class="k">LIMIT</span>  5;</pre>
+    </div>
+  </div>
+</section>
+
+<section id="process" style="padding-top:20px">
+  <div class="wrap">
+    <h2>How I work on a data project</h2>
+    <p class="sub">The same five steps on every project, so the results can be trusted.</p>
+    <div class="process">
+      <div class="step"><h3>Understand</h3><p>Agree on the business question and what a good answer looks like.</p></div>
+      <div class="step"><h3>Collect</h3><p>Pull the data with SQL, Excel files or other sources.</p></div>
+      <div class="step"><h3>Clean</h3><p>Fix duplicates, missing values and wrong formats using Python or Power Query.</p></div>
+      <div class="step"><h3>Analyse</h3><p>Explore patterns, test ideas and calculate the key measures.</p></div>
+      <div class="step"><h3>Present</h3><p>Build a clear dashboard and explain what to do next.</p></div>
+    </div>
+  </div>
+</section>
+<section class="sample-projects" id="projects">
+    <h2>SAMPLE PROJECTS</h2>
+
+    <div class="sample-gallery">
+        <img src="https://imgs.search.brave.com/NXT9A_CGOWZ7q_egaUuBmpXzzQpLMLUb2okaTm6YYI4/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9jZG4t/ZHlubWVkaWEtMS5t/aWNyb3NvZnQuY29t/L2lzL2ltYWdlL21p/Y3Jvc29mdGNvcnAv/ZXhjZWwtbXVsdGlw/bGUtc3ByZWFkc2hl/ZXRzXzgwMHg0NTA_/cmVzTW9kZT1zaGFy/cDImb3BfdXNtPTEu/NSwwLjY1LDE1LDAm/d2lkPTE2NjQmaGVp/PTEwNjImcWx0PTEw/MCZmbXQ9cG5nLWFs/cGhhJmZpdD1jb25z/dHJhaW4" alt="Dahboard">
+        <img src="https://imgs.search.brave.com/jos_6xEAEXCdUXesA3xA5__dsp20RhIic3hmQYPYYqQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/cHJvZC53ZWJzaXRl/LWZpbGVzLmNvbS82/NWExMWE3MjgzNGNi/ODk5YmM1NGE3ZDYv/NjZjNWYyN2JhZjZk/ZjA0ZjQwOTZjZDIy/XzY2YzVmMTQzZmFh/MjAxZDM2Njg5MGM4/MV9wb3dlci1iaS1k/YXNoYm9hcmQud2Vi/cA" alt="Dashboard"> 
+    <img src="https://imgs.search.brave.com/o4xRM6d3k-zPsvaImwlryRIAbJ8lXx22SvJinaA7Dsc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sZWFy/bi5taWNyb3NvZnQu/Y29tL2VuLXVzL3Bv/d2VyLWJpL2NvbGxh/Ym9yYXRlLXNoYXJl/L29mZmljZS1pbnRl/Z3JhdGlvbi9tZWRp/YS9zZXJ2aWNlLWFu/YWx5emUtaW4tZXhj/ZWwvb3Blbi1leGNl/bC13ZWIucG5n" alt="Dashboard">
+</div>
+</section>
+
+<section id="about" style="padding-top:20px">
+  <div class="wrap about">
+        <div class="profile-photo">
+    <img src="https://images.pexels.com/photos/5831259/pexels-photo-5831259.jpeg" alt="My Profile Photo">
+</div>
+    <div>
+      <h2>About me</h2>
+      <p>I am a data analyst who enjoys finding the story inside the numbers. I start with the question the business is asking, then choose the right tool to answer it.</p>
+      <p>I use Python and SQL to collect and clean data, Excel for quick analysis, and Power BI to present results in dashboards that are simple to read.</p>
+      <p>I am looking for an opportunity where I can keep learning and help a team make better decisions.</p>
+      <h3 style="font-size:20px;margin:26px 0 12px">Certifications</h3>
+      <div class="certs">
+        <span>MY CERTIFICATION</span>
+      </div>
+    </div>
+  
+</section>
+
+<section style="padding-top:20px">
+  <div class="wrap">
+    <h2>How I can help</h2>
+    <p class="sub">Work I can take on for a team or a client.</p>
+    <div class="services">
+      <div class="service"><h3>Dashboards and reports</h3><p>Power BI and Excel dashboards that track the numbers your team cares about.</p></div>
+      <div class="service"><h3>Data cleaning</h3><p>Turning messy spreadsheets and databases into reliable, ready-to-use data.</p></div>
+      <div class="service"><h3>Analysis and insights</h3><p>Answering business questions with SQL and Python, explained in plain language.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:20px">
+  <div class="wrap">
+    <div class="contact">
+      <h2>Let's work with your data</h2>
+      <p>Have a role, a project or a dataset that needs answers? Send me a message.</p>
+      <div class="btns">
+        <a class="btn" href="mailto:titronic465@gmail.com">Email me</a>
+        <a class="btn" href="Whatsapp:0142753233">Whatsapp Me</a>
+          </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>&copy; <span id="year"></span> Titronic. All rights reserved.</p>
+    <p>Want a website like this? <a href="tel:0142753233">Contact me on 0142753233</a> and I will build one for you.</p>
+  </div>
+</footer>
+
+<dialog id="modal" aria-labelledby="mTitle">
+  <div class="dhead">
+    <h3 id="mTitle"></h3>
+    <button class="close" id="mClose" aria-label="Close project details">&times;</button>
+  </div>
+  <div class="dbody" id="mBody"></div>
+</dialog>
+
+<script src="js/projects.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
